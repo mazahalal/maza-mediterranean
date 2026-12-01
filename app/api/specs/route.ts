@@ -83,9 +83,8 @@ function buildSpecs() {
         country: 'US',
       },
       hours: {
-        tue_wed_thu: '11:00-20:00',
-        fri_sat: '10:00-23:00',
-        sun: '10:00-20:00',
+        tue_wed_thu_sun: '11:00-20:00',
+        fri_sat: '11:00-23:00',
         closed: ['Monday'],
       },
     },
