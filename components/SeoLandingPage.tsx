@@ -155,7 +155,7 @@ export default function SeoLandingPage({
             Order from Maza
           </h2>
           <p className="text-[#B8B8B8] mb-5">
-            3491 W Frye Rd, Suite 2, Chandler, AZ 85226 · Tue–Thu 11am–8pm · Fri–Sat 10am–11pm · Sun 10am–8pm ·
+            3491 W Frye Rd, Suite 2, Chandler, AZ 85226 · Tue–Thu & Sun 11am–8pm · Fri–Sat 11am–11pm ·
             Closed Mondays
           </p>
           <div className="flex flex-wrap justify-center gap-3">
