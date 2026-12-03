@@ -46,6 +46,7 @@ const images = {
   'Chicken Shish Kebab|Plates': '/images/maza/menu/opt-chicken-shish-plate.jpg',
   'Mix Kebab|Plates': '/images/maza/menu/opt-mix-kebab-plate.jpg',
   'Chicken Tikka Plate|Plates': '/images/maza/menu/opt-chicken-tikka-plate.jpg',
+  'Crescent Chicken Tikka Plate|Plates': '/images/maza/menu/opt-chicken-tikka-plate.jpg',
   'Lamb Tikka Plate|Plates': '/images/maza/menu/opt-lamb-tikka-plate.jpg',
   'Appetizer Plate|Plates': '/images/maza/menu/opt-appetizer-plate.jpg',
   'Grilled Chicken Teriyaki Plate|Plates': '/images/maza/menu/opt-chicken-teriyaki-plate.jpg',
