@@ -22,7 +22,7 @@ export const menuData: MenuCategory[] = [
       { name: "Beef + Lamb Shish Kebab Wrap", price: "$12.99", image: "/images/maza/menu/opt-beef-shish-kebab-wrap-vertical.jpg" },
       { name: "Chicken Shish Kebab Wrap", price: "$12.99", image: "/images/maza/menu/opt-chicken-shish-kebab-wrap-vertical.jpg" },
       { name: "Chicken Tikka Wrap", price: "$11.43" },
-      { name: "Crescent Chicken Tikka Wrap", price: "$14.55", note: "Hand-slaughter Crescent chicken · same build as Chicken Tikka" },
+      { name: "Crescent Chicken Tikka Wrap", price: "$14.55", note: "Hand-slaughter Crescent chicken" },
       { name: "Crispy Chicken Wrap", price: "$14.55", image: "/images/maza/menu/opt-crispy-chicken-wrap.jpg" },
       { name: "Falafel Wrap", price: "$9.35", image: "/images/maza/menu/opt-falafel-wrap-vertical.jpg" },
       { name: "Lamb Tikka Wrap", price: "$13.51" },
