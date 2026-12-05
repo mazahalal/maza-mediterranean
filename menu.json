@@ -377,6 +377,11 @@
           "name": "SunBerry Farms Organic Juice Drink",
           "price": "$1.49",
           "note": "6.75oz box · Grape, Apple, Fruit Punch"
+        },
+        {
+          "name": "Ayran",
+          "price": "$2.99",
+          "note": "12oz cup · salted yogurt drink"
         }
       ]
     },

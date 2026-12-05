@@ -463,6 +463,10 @@
                 [
                   "Drinks",
                   "Minute Maid Lemonade"
+                ],
+                [
+                  "Drinks",
+                  "Ayran"
                 ]
               ]
             },
@@ -485,7 +489,8 @@
             "drink-ad-vita-coco.jpg",
             "drink-ad-sunberry-juices.jpg",
             "drink-ad-minute-maid-lemonade.jpg",
-            "drink-ad-coke-zero.jpg"
+            "drink-ad-coke-zero.jpg",
+            "drink-ad-ayran.jpg"
           ],
           "ad_prices": [
             "SM $1.99\nLG $3.99",
@@ -496,9 +501,10 @@
             "$2.99",
             "$1.49",
             "$2.99",
-            "$2.49"
+            "$2.49",
+            "$2.99"
           ],
-          "_ad_note": "Carousel: iced tea, mex coke, gatorade, vita coco, sunberry, MM lemonade $2.99, coke zero $2.49. Accepted Frank 2026-11-10; Al Reef juices $2.49 restored 2026-12-05."
+          "_ad_note": "Carousel: iced tea, mex coke, gatorade, vita coco, sunberry, MM lemonade $2.99, coke zero $2.49. Accepted Frank 2026-11-10; Al Reef juices $2.49 restored 2026-12-05; Ayran $2.99 12oz added 2026-12-05 (Frank: Perfect + price lock 2026-12-04)."
         },
         "sharbat": {
           "section": "Sharbat"
