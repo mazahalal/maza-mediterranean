@@ -135,7 +135,7 @@ export const menuData: MenuCategory[] = [
       { name: "Gatorade", price: "$2.49", note: "12oz · Fierce Fruit Punch + Berry, Glacier Freeze, Fierce Blue Cherry" },
       { name: "Vita Coco Coconut Water", price: "$2.99", note: "11.1oz" },
       { name: "SunBerry Farms Organic Juice Drink", price: "$1.49", note: "6.75oz box · Grape, Apple, Fruit Punch" },
-      { name: "Ayran", price: "$2.99", note: "12oz cup · salted yogurt drink" }
+      { name: "Ayran", price: "SM $1.99 | LG $2.99", note: "12oz | 24oz · salted yogurt drink" }
     ],
   },
   {
