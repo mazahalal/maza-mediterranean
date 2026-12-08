@@ -2,16 +2,16 @@
 
 Incident class: agents open a stale local branch/worktree (e.g. `feat/catering-home-promo` or the shared `main` checkout lagging origin), see old hours (`Tue–Sun 10am–10pm`), and open “fix hours” work while production is already correct.
 
-## Canonical hours (live + `origin/main` as of #184)
+## Canonical hours (live + `origin/main` as of #189)
 
 | Days | Hours | Schema |
 |------|-------|--------|
 | Mon | Closed | — |
 | Tue–Thu | 11am–8pm | opens 11:00 / closes 20:00 |
-| Fri–Sat | 10am–11pm | opens 10:00 / closes 23:00 |
-| Sun | 10am–8pm | opens 10:00 / closes 20:00 |
+| Fri–Sat | 11am–11pm | opens 11:00 / closes 23:00 |
+| Sun | 11am–8pm | opens 11:00 / closes 20:00 |
 
-Shipped: PR [#184](https://github.com/mazahalal/maza-mediterranean/pull/184) → merge `91359b9` on `main` (2026-11-17). Vercel Production tracked that SHA and later `e6cd2f6` (still contains #184).
+Shipped: PR [#189](https://github.com/mazahalal/maza-mediterranean/pull/189) → merge `3285262` on `main` (2026-12-01) moved visible copy + JSON-LD + specs/UCP + printable brand hours to "open 11am every day". Frank confirmed this set canonical on 2026-12-08 (decision B: Sunday genuinely opens 11am; the change is intentional and recent). The prior locked set C (PR [#184](https://github.com/mazahalal/maza-mediterranean/pull/184) → `91359b9`, locked 2026-11-26) is **stale** — do not re-align to it. PR #193 (JSON-LD → set C) was closed unmerged as the wrong direction.
 
 Verify live before any hours edit:
 
@@ -37,7 +37,7 @@ SEO / agent identity surfaces (keep in sync on any real hours change):
 
 - `data/neighborhoods.ts`
 - `data/offerings.ts`
-- `public/llms.txt` — answer-engine facts (missed in #184; fixed set C)
+- `public/llms.txt` — answer-engine facts (aligned to the #189 11am set 2026-12-08)
 - `app/api/specs/route.ts` + `app/.well-known/ucp/route.ts` — machine hours
 
 There is **no** single runtime config file. Hours are duplicated strings. Any intentional change is a multi-file PR; use `git grep` for `11am`, `10am`, `OpeningHours`, `opens:`, and `llms.txt`.
@@ -83,7 +83,7 @@ git grep -n 'OpeningHours\|11am–8pm\|10am–10pm' -- app components data | hea
 
 Before opening an hours-related PR:
 
-1. `git merge-base --is-ancestor 91359b9 origin/main` (or newer hours SHA once this doc is updated)
+1. `git merge-base --is-ancestor 3285262 origin/main` (the #189 hours SHA; the current canonical set)
 2. curl live site hours snippet
 3. If live == table above → stop; comment “already shipped”
 
