@@ -78,18 +78,27 @@ export default function RootLayout({
                 addressCountry: "US",
               },
               telephone: "(480) 534-6550",
+              // Hours SoT: locked set C (Frank 2026-11-26; shipped #184 91359b9).
+              // Tue–Thu 11:00–20:00 · Fri–Sat 10:00–23:00 · Sun 10:00–20:00 · Mon closed.
+              // See docs/HOURS-AND-CHECKOUT.md. Do not invent a fourth set.
               openingHoursSpecification: [
                 {
                   "@type": "OpeningHoursSpecification",
-                  dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Sunday"],
+                  dayOfWeek: ["Tuesday", "Wednesday", "Thursday"],
                   opens: "11:00",
                   closes: "20:00",
                 },
                 {
                   "@type": "OpeningHoursSpecification",
                   dayOfWeek: ["Friday", "Saturday"],
-                  opens: "11:00",
+                  opens: "10:00",
                   closes: "23:00",
+                },
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: ["Sunday"],
+                  opens: "10:00",
+                  closes: "20:00",
                 },
               ],
               url: "https://mazahalalfood.com",
