@@ -36,7 +36,7 @@ const montserrat = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://mazahalalfood.com"),
   title: "Maza Mediterranean Cuisine | Chandler, AZ",
-  description: "Big portions. Real ingredients. Honest prices. Family-owned Mediterranean restaurant in Chandler, AZ. Open Tue–Thu & Sun 11am–8pm, Fri–Sat 11am–11pm. Closed Mondays.",
+  description: "Big portions. Real ingredients. Honest prices. Family-owned Mediterranean restaurant in Chandler, AZ. Open Tue–Thu & Sun 11am–8pm, Fri–Sat 11am–10pm. Closed Mondays.",
   icons: {
     icon: "/maza_ornate_logo.webp",
   },
@@ -89,7 +89,7 @@ export default function RootLayout({
                   "@type": "OpeningHoursSpecification",
                   dayOfWeek: ["Friday", "Saturday"],
                   opens: "11:00",
-                  closes: "23:00",
+                  closes: "22:00",
                 },
               ],
               url: "https://mazahalalfood.com",
@@ -130,7 +130,7 @@ export default function RootLayout({
                 "East Valley dining",
               ],
               description:
-                "Big portions. Real ingredients. Honest prices. Family-owned Mediterranean restaurant in Chandler, AZ. Open Tue–Thu & Sun 11am–8pm, Fri–Sat 11am–11pm. Closed Mondays.",
+                "Big portions. Real ingredients. Honest prices. Family-owned Mediterranean restaurant in Chandler, AZ. Open Tue–Thu & Sun 11am–8pm, Fri–Sat 11am–10pm. Closed Mondays.",
               potentialAction: {
                 "@type": "ReserveAction",
                 "target": "https://mazahalalfood.com/contact",
@@ -153,7 +153,7 @@ export default function RootLayout({
                   name: "What are your hours?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "We are open Tuesday through Thursday and Sunday 11am–8pm, and Friday and Saturday 11am–11pm. Closed Mondays."
+                    text: "We are open Tuesday through Thursday and Sunday 11am–8pm, and Friday and Saturday 11am–10pm. Closed Mondays."
                   }
                 },
                 {
