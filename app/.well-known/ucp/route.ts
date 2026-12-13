@@ -131,9 +131,9 @@ export async function GET() {
       },
       hours: {
         tue_wed_thu_sun: "11:00-20:00",
-        fri_sat: "11:00-23:00",
+        fri_sat: "11:00-22:00",
         closed: ["Monday"],
-        note: "Tue–Thu & Sun 11:00am–8:00pm; Fri–Sat 11:00am–11:00pm. Closed Mondays.",
+        note: "Tue–Thu & Sun 11:00am–8:00pm; Fri–Sat 11:00am–10:00pm. Closed Mondays.",
       },
       sameAs: MAZA_SAME_AS,
     },

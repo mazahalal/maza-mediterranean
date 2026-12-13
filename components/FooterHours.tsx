@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { getActiveSiteNotice } from "@/lib/site-notices";
 
-const DEFAULT_HOURS = "Mon Closed · Tue–Thu & Sun 11am–8pm · Fri–Sat 11am–11pm";
+const DEFAULT_HOURS = "Mon Closed · Tue–Thu & Sun 11am–8pm · Fri–Sat 11am–10pm";
 
 /** Hours line that swaps in temporary closure copy while a site notice is live. */
 export default function FooterHours() {

@@ -124,7 +124,7 @@ export default function PlazaLunchPage() {
             </p>
             <PhoneLink className="mt-3 inline-block text-lg font-medium text-[#D3AB5E] hover:underline" />
             <p className="mt-3 text-sm text-[#B8B8B8]">
-              Open Tue–Thu & Sun 11am–8pm · Fri–Sat 11am–11pm. Closed Mondays.
+              Open Tue–Thu & Sun 11am–8pm · Fri–Sat 11am–10pm. Closed Mondays.
             </p>
             <div className="mt-5 grid grid-cols-2 gap-3">
               <a

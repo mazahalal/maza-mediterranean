@@ -2,16 +2,18 @@
 
 Incident class: agents open a stale local branch/worktree (e.g. `feat/catering-home-promo` or the shared `main` checkout lagging origin), see old hours (`Tue–Sun 10am–10pm`), and open “fix hours” work while production is already correct.
 
-## Canonical hours (live + `origin/main` as of #189)
+## Canonical hours (marketing lock 2026-12-11, Frank Discord Hours thread)
 
 | Days | Hours | Schema |
 |------|-------|--------|
 | Mon | Closed | — |
 | Tue–Thu | 11am–8pm | opens 11:00 / closes 20:00 |
-| Fri–Sat | 11am–11pm | opens 11:00 / closes 23:00 |
+| Fri–Sat | 11am–10pm | opens 11:00 / closes 22:00 |
 | Sun | 11am–8pm | opens 11:00 / closes 20:00 |
 
-Shipped: PR [#189](https://github.com/mazahalal/maza-mediterranean/pull/189) → merge `3285262` on `main` (2026-12-01) moved visible copy + JSON-LD + specs/UCP + printable brand hours to "open 11am every day". Frank confirmed this set canonical on 2026-12-08 (decision B: Sunday genuinely opens 11am; the change is intentional and recent). The prior locked set C (PR [#184](https://github.com/mazahalal/maza-mediterranean/pull/184) → `91359b9`, locked 2026-11-26) is **stale** — do not re-align to it. PR #193 (JSON-LD → set C) was closed unmerged as the wrong direction.
+Marketing SoT: `/srv/apps/tricon-marketing/clients/maza-mediterranean/brand/HOURS.md` + `brand/brand.json` (`hours.marketing_lock: LOCKED`, `fri_sat: 11:00-22:00`); log `clients/maza-mediterranean/log/2026-12-11-hours-fri-sat-10pm.md`.
+
+Shipped: PR [#195](https://github.com/mazahalal/maza-mediterranean/pull/195) moves Fri–Sat close from 11pm (23:00) to 10pm (22:00) across visible copy + JSON-LD + specs/UCP + llms.txt. This **supersedes** the #189 set (merge `3285262`, PR #189 / #194 stamp) for the Fri–Sat close only; Tue–Thu & Sun 11am–8pm and Mon closed are unchanged. The older locked set C (PR [#184](https://github.com/mazahalal/maza-mediterranean/pull/184) → `91359b9`, Fri–Sat 10am–11pm / Sun 10am open) remains **stale** — do not re-align to it. PR #193 (JSON-LD → set C) was closed unmerged as the wrong direction.
 
 Verify live before any hours edit:
 
@@ -37,7 +39,7 @@ SEO / agent identity surfaces (keep in sync on any real hours change):
 
 - `data/neighborhoods.ts`
 - `data/offerings.ts`
-- `public/llms.txt` — answer-engine facts (aligned to the #189 11am set 2026-12-08)
+- `public/llms.txt` — answer-engine facts (aligned to the 2026-12-11 marketing lock: Fri–Sat 10pm close)
 - `app/api/specs/route.ts` + `app/.well-known/ucp/route.ts` — machine hours
 
 There is **no** single runtime config file. Hours are duplicated strings. Any intentional change is a multi-file PR; use `git grep` for `11am`, `10am`, `OpeningHours`, `opens:`, and `llms.txt`.
@@ -83,7 +85,7 @@ git grep -n 'OpeningHours\|11am–8pm\|10am–10pm' -- app components data | hea
 
 Before opening an hours-related PR:
 
-1. `git merge-base --is-ancestor 3285262 origin/main` (the #189 hours SHA; the current canonical set)
+1. `git merge-base --is-ancestor 3285262 origin/main` (the #189 hours SHA; base of the current lock — Fri–Sat close superseded by the 2026-12-11 marketing lock, table above)
 2. curl live site hours snippet
 3. If live == table above → stop; comment “already shipped”
 

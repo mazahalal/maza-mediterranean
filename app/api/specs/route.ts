@@ -84,7 +84,7 @@ function buildSpecs() {
       },
       hours: {
         tue_wed_thu_sun: '11:00-20:00',
-        fri_sat: '11:00-23:00',
+        fri_sat: '11:00-22:00',
         closed: ['Monday'],
       },
     },
