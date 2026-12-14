@@ -57,6 +57,7 @@ export const menuData: MenuCategory[] = [
   },
   {
     category: "Loaded Fries",
+    subtitle: "Choose up to 3 sauces: Tahini, Garlic Sauce, Sriracha Mayo, Sriracha, Maza Special Sauce, Pomegranate Molasses. Sauce on the side available.",
     items: [
       { name: "Shredded Chicken", price: "$11.49", notes: ["Choose up to 3 sauces: Tahini, Garlic Sauce, Sriracha Mayo, Sriracha, Maza Special Sauce, Pomegranate Molasses. Sauce on the side available."] },
       { name: "Shredded Steak", price: "$12.89", image: "/images/maza/menu/opt-loaded-fries-steak.jpg" },
