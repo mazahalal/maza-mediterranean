@@ -763,7 +763,7 @@
     <div class="s3-row1-block">
       <div class="text-block">
         <h2 class="band-title"><span class="rule"></span>{{ s.row1.left.name }}<span class="rule"></span></h2>
-        <p class="band-sub">{{ s.row1.left.subtitle }}</p>
+        {% if s.row1.left.subtitle %}<p class="band-sub">{{ s.row1.left.subtitle }}</p>{% endif %}
         {% for item in s.row1.left["items"] %}
         <div class="tv-item"><span class="name">{{ item.name }}</span><span class="dots"></span><span class="price">{{ item.price }}</span></div>
         {% endfor %}
@@ -819,7 +819,7 @@
     <div class="s3-row1-block">
       <div class="text-block">
         <h2 class="band-title"><span class="rule"></span>{{ s.row1.right.name }}<span class="rule"></span></h2>
-        <p class="band-sub">{{ s.row1.right.subtitle }}</p>
+        {% if s.row1.right.subtitle %}<p class="band-sub">{{ s.row1.right.subtitle }}</p>{% endif %}
         {% for item in s.row1.right["items"] %}
         <div class="tv-item"><span class="name">{{ item.name }}</span><span class="dots"></span><span class="price">{{ item.price }}</span></div>
         {% endfor %}
