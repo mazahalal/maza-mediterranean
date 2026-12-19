@@ -23,11 +23,6 @@
           "price": "$11.43"
         },
         {
-          "name": "Crescent Chicken Tikka Wrap",
-          "price": "$14.55",
-          "note": "Hand-slaughter Crescent chicken"
-        },
-        {
           "name": "Crispy Chicken Wrap",
           "price": "$14.55"
         },
@@ -86,13 +81,6 @@
           "price": "$19.67",
           "notes": [
             "2 Chicken Tikka, 1 Pita, rice, salad, baba ghanoush & hummus + tahini"
-          ]
-        },
-        {
-          "name": "Crescent Chicken Tikka Plate",
-          "price": "$24.87",
-          "notes": [
-            "2 Crescent Chicken Tikka (hand-slaughter), 1 Pita, rice, salad, baba ghanoush & hummus + tahini"
           ]
         },
         {
@@ -432,6 +420,20 @@
       "price": "$9.49",
       "_from_section": "Sides",
       "_hide_reason": "temporary stock gap — urgent hide site+TV; restore when back"
+    },
+    {
+      "name": "Crescent Chicken Tikka Wrap",
+      "price": "$14.55",
+      "note": "Hand-slaughter Crescent chicken",
+      "reason": "temporarily paused — do not show on website or TVs; restore via one-line revert"
+    },
+    {
+      "name": "Crescent Chicken Tikka Plate",
+      "price": "$24.87",
+      "notes": [
+        "2 Crescent Chicken Tikka (hand-slaughter), 1 Pita, rice, salad, baba ghanoush & hummus + tahini"
+      ],
+      "reason": "temporarily paused — do not show on website or TVs; restore via one-line revert"
     }
   ]
 }
