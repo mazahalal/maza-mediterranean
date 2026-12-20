@@ -20,7 +20,8 @@
         },
         {
           "name": "Chicken Tikka Wrap",
-          "price": "$11.43"
+          "price": "$11.43",
+          "out_of_stock": "sold-out-today"
         },
         {
           "name": "Crispy Chicken Wrap",
@@ -32,7 +33,8 @@
         },
         {
           "name": "Lamb Tikka Wrap",
-          "price": "$13.51"
+          "price": "$13.51",
+          "out_of_stock": "sold-out-today"
         },
         {
           "name": "Ribeye Tikka Wrap",
@@ -81,14 +83,16 @@
           "price": "$19.67",
           "notes": [
             "2 Chicken Tikka, 1 Pita, rice, salad, baba ghanoush & hummus + tahini"
-          ]
+          ],
+          "out_of_stock": "sold-out-today"
         },
         {
           "name": "Lamb Tikka Plate",
           "price": "$20.71",
           "notes": [
             "2 Lamb Tikka, 1 Pita, rice, salad, baba ghanoush & hummus + tahini"
-          ]
+          ],
+          "out_of_stock": "sold-out-today"
         },
         {
           "name": "Ribeye Tikka Plate",
