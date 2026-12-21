@@ -151,7 +151,6 @@ def _menu_index(local_photos: dict) -> tuple[dict, dict]:
                 "all_notes": notes,
                 "first_note": notes[0] if notes else "",
                 "photo": local_photos.get(key),
-                "out_of_stock": bool(it.get("out_of_stock")),  # daily sold-out flag from menu.json
             }
             refs.append((sec["name"], it["name"]))
         section_index[sec["name"]] = {
