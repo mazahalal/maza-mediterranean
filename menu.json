@@ -189,6 +189,13 @@
       "name": "Specials",
       "items": [
         {
+          "name": "Quzi",
+          "price": "$22.22",
+          "notes": [
+            "Weekly special — lamb served with biryani and okra soup"
+          ]
+        },
+        {
           "name": "Tepsi Baytinijan",
           "price": "$20.00",
           "notes": [
