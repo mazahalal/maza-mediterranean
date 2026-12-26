@@ -90,6 +90,28 @@ export const MAZA_SPECIAL_MIDWEEK: ActivePromo = {
   endsAt: Date.parse("2026-09-24T05:00:00.000Z"),
 };
 
+/**
+ * Quzi weekly special — Sat Dec 26 through Sun Dec 27 close (Phoenix).
+ * New weekly special, no regular price — salePrice/regularPrice both $22.22.
+ */
+export const QUZI_WEEKLY_SPECIAL: ActivePromo = {
+  id: "quzi-weekly-2026-12-26",
+  title: "Weekly Special",
+  itemName: "Quzi",
+  salePrice: "$22.22",
+  regularPrice: "$22.22",
+  blurb: "Lamb served with biryani and okra soup",
+  waitNote: "",
+  orderAheadNote: "Dine-in or pickup. Call (480) 534-6550.",
+  whenLabel: "Saturday & Sunday only",
+  imageSrc: "/images/maza/promos/quzi-weekly.jpg",
+  imageAlt:
+    "Quzi lamb with biryani and okra soup at Maza Mediterranean Cuisine Chandler AZ",
+  // Sat Dec 26 00:00 Phoenix → Sun Dec 27 22:00 Phoenix (store close)
+  startsAt: Date.parse("2026-12-26T07:00:00.000Z"),
+  endsAt: Date.parse("2026-12-28T05:00:00.000Z"),
+};
+
 export function isPromoActive(
   promo: ActivePromo,
   now: Date | number = Date.now(),
@@ -101,6 +123,7 @@ export function isPromoActive(
 export function getActiveHomepagePromo(
   now: Date | number = Date.now(),
 ): ActivePromo | null {
+  if (isPromoActive(QUZI_WEEKLY_SPECIAL, now)) return QUZI_WEEKLY_SPECIAL;
   if (isPromoActive(MAZA_SPECIAL_MIDWEEK, now)) return MAZA_SPECIAL_MIDWEEK;
   if (isPromoActive(GYRO_WEEKEND_SPECIAL, now)) return GYRO_WEEKEND_SPECIAL;
   if (isPromoActive(SAMAK_WEEKEND_SPECIAL, now)) return SAMAK_WEEKEND_SPECIAL;
