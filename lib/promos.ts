@@ -100,13 +100,13 @@ export const QUZI_WEEKLY_SPECIAL: ActivePromo = {
   itemName: "Quzi",
   salePrice: "$22.22",
   regularPrice: "$22.22",
-  blurb: "Lamb served with biryani and okra soup",
+  blurb: "Lamb served over a bed of rice with okra soup",
   waitNote: "",
   orderAheadNote: "Dine-in or pickup. Call (480) 534-6550.",
   whenLabel: "Saturday & Sunday only",
   imageSrc: "/images/maza/promos/quzi-weekly.jpg",
   imageAlt:
-    "Quzi lamb with biryani and okra soup at Maza Mediterranean Cuisine Chandler AZ",
+    "Quzi lamb over a bed of rice with okra soup at Maza Mediterranean Cuisine Chandler AZ",
   // Sat Dec 26 00:00 Phoenix → Sun Dec 27 22:00 Phoenix (store close)
   startsAt: Date.parse("2026-12-26T07:00:00.000Z"),
   endsAt: Date.parse("2026-12-28T05:00:00.000Z"),
